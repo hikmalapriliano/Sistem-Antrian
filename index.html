@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistem Antrian</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <i data-lucide="clipboard-list" class="icon"></i>
+      <h1>Sistem Antrian</h1>
+    </div>
+    <p>Kelola antrian dengan mudah dan efisien</p>
+  </header>
+
+  <div class="input-section">
+    <input type="text" id="namaInput" placeholder="Masukkan nama..." />
+    <button id="tambahBtn" class="btn primary">
+      <i data-lucide="plus"></i> Tambah
+    </button>
+    <button id="tampilkanBtn" class="btn info">
+      <i data-lucide="monitor"></i> Tampilkan ke Layar
+    </button>
+    <button id="downloadBtn" class="btn success">
+      <i data-lucide="download"></i> Download CSV
+    </button>
+    <button id="hapusSemuaBtn" class="btn danger">
+      <i data-lucide="trash-2"></i> Hapus Semua
+    </button>
+  </div>
+
+  <table id="tabelAntrian">
+    <thead>
+      <tr>
+        <th>Nomor</th>
+        <th>Nama</th>
+        <th>Status</th>
+        <th>Waktu</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <div id="notif"></div>
+
+  <script src="script.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
